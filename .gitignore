@@ -1,0 +1,8 @@
+# Tambahkan file untuk diabaikan (optional tapi disarankan)
+# Misalnya: echo "go-file-hasher" >> .gitignore
+
+# Tambahkan semua file
+git add .
+
+# Buat commit awal
+git commit -m "Initial commit: Go File Hashing CLI Utility"
